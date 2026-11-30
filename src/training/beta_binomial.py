@@ -10,7 +10,15 @@ from scipy.stats import beta
 def estimate_posterior(
     n_defaults: int, n_loans: int, a: float = 1, b: float = 1
 ) -> dict[str, float]:
-    """Update Beta(a, b) and report its mean and central 95% interval in percent."""
+    """Update a Beta prior using observed default and loan counts.
+
+    Returns
+    -------
+    dict[str, float]
+        alpha and beta are the posterior shape parameters. posterior_mean_pct
+        is the posterior mean. posterior_lower_pct and posterior_upper_pct
+        are the endpoints of the central 95% credible interval, in percent.
+    """
     if (
         not isinstance(n_defaults, Integral)
         or not isinstance(n_loans, Integral)
@@ -39,7 +47,18 @@ def compare_posteriors(
     rng: np.random.Generator,
     n_draws: int,
 ) -> dict[str, float]:
-    """Compare disjoint cohorts and express the rate change in percentage points."""
+    """Compare independent posterior rates for two disjoint cohorts.
+
+    Returns
+    -------
+    dict[str, float]
+        prob_increase is the probability of an increase on the 0-1 scale.
+        difference_pp is the current mean minus the reference mean.
+        lower_95_pp and upper_95_pp delimit the central 95% credible interval
+        for that difference. All differences are in percentage points.
+        mc_standard_error is the Monte Carlo standard error of prob_increase.
+    """
+    """Compara posteriores independientes. La diferencia se expresa en puntos porcentuales."""
     if n_draws < 2:
         raise ValueError("Expected at least two Monte Carlo draws.")
 
