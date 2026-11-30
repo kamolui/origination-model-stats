@@ -1,4 +1,4 @@
-mes_emision,conjunto,n_prestamos,n_incumplidos,tasa_incumplimiento_pct
+issue_d,split,n_loans,n_defaults,default_rate_pct
 2008-06-01,train,66,7,10.61
 2008-07-01,train,83,17,20.48
 2008-08-01,train,71,6,8.45
