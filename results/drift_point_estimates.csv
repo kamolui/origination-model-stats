@@ -1,0 +1,15 @@
+feature,psi,ks_statistic,ks_pvalue,ref_count,target_count,drift_alert,comparison
+loan_amnt,0.152622,0.158934,0.0,92095,32125,Moderate Drift,train_vs_test
+int_rate,0.154441,0.166549,0.0,92095,32125,Moderate Drift,train_vs_test
+dti,0.106835,0.098972,1.5566016761240884e-203,92095,32125,Moderate Drift,train_vs_test
+annual_inc,0.046238,0.076641,4.045025170834418e-122,92095,32125,No Drift,train_vs_test
+delinq_2yrs,0.002045,0.015318,0.000027680261328788913,92095,32125,No Drift,train_vs_test
+term,0.000451,0.008786,0.05029538621565277,92095,32125,No Drift,train_vs_test
+emp_length,0.042096,0.090965,7.473709221095745e-166,89092,30951,No Drift,train_vs_test
+loan_amnt,0.077105,0.110324,4.384069950542707e-99,92095,10350,No Drift,train_vs_validation
+int_rate,0.265068,0.226008,0.0,92095,10350,Significant Drift,train_vs_validation
+dti,0.077463,0.089432,3.3561859362782024e-65,92095,10350,No Drift,train_vs_validation
+annual_inc,0.009603,0.034136,7.443027407299846e-10,92095,10350,No Drift,train_vs_validation
+delinq_2yrs,0.005357,0.025158,0.000015078567073590098,92095,10350,No Drift,train_vs_validation
+term,0.003642,0.025638,9.574041006461717e-6,92095,10350,No Drift,train_vs_validation
+emp_length,0.063084,0.113475,5.71556854709106e-100,89092,9853,No Drift,train_vs_validation

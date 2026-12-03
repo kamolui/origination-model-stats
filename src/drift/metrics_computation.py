@@ -109,6 +109,11 @@ def compute_psi_table(
         edges = np.unique(raw_edges)
         if len(edges) < 2:
             edges = np.array([ref_clean.min() - 1e-6, ref_clean.max() + 1e-6])
+        elif len(edges) < 3:
+            # Two distinct values (e.g. a binary feature) collapse the quantile
+            # grid into a single bin. Fall back to uniform edges so the target
+            # proportions can still differ from the reference.
+            edges = np.linspace(ref_clean.min(), ref_clean.max(), n_bins + 1)
     elif strategy == "uniform":
         edges = np.linspace(ref_clean.min(), ref_clean.max(), n_bins + 1)
     else:

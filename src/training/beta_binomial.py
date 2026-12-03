@@ -58,7 +58,6 @@ def compare_posteriors(
         for that difference. All differences are in percentage points.
         mc_standard_error is the Monte Carlo standard error of prob_increase.
     """
-    """Compara posteriores independientes. La diferencia se expresa en puntos porcentuales."""
     if n_draws < 2:
         raise ValueError("Expected at least two Monte Carlo draws.")
 
