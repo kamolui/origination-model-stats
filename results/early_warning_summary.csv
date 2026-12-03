@@ -1,0 +1,4 @@
+kind,n_replicates,n_detected,n_degraded,n_false_alarm_pre,n_alerted_before_degradation,median_detection_lag,median_confirmation_lag,median_lead_time_periods
+label_flip,30,12,30,17,0,4.0,0.0,-3.5
+mean_shift,30,30,6,17,5,0.0,2.0,1.5
+noise,30,30,30,17,2,3.0,3.0,-1.0

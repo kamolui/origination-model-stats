@@ -81,6 +81,18 @@ def test_tied_quantiles_handling():
     assert psi > 0.0
 
 
+def test_psi_binary_feature_uses_more_than_one_bin():
+    # A two-valued feature (e.g. term) must not collapse into a single bin.
+    ref = pl.Series("term", [36.0] * 700 + [60.0] * 300)
+    tgt = pl.Series("term", [36.0] * 400 + [60.0] * 600)
+
+    psi = compute_psi(ref, tgt, n_bins=10)
+    table = compute_psi_table(ref, tgt, n_bins=10)
+
+    assert table.height >= 2
+    assert psi > 0.1
+
+
 def test_compute_drift_summary():
     np.random.seed(42)
     df_ref = pl.DataFrame({

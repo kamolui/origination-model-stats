@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.12"
 
 [[package]]
@@ -422,6 +422,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "matplotlib" },
+    { name = "numpy" },
     { name = "polars" },
     { name = "scipy" },
 ]
@@ -434,6 +435,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "matplotlib", specifier = ">=3.11.2" },
+    { name = "numpy", specifier = ">=2.5" },
     { name = "polars", specifier = ">=2.2.0" },
     { name = "scipy", specifier = ">=1.18.1" },
 ]

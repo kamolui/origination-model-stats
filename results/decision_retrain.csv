@@ -1,0 +1,4 @@
+window,p_drift,loss_keep,loss_retrain,recommend_retrain,expected_saving
+test,0.41273,0.0,0.0,false,0.0
+validation,0.99963,943151.6213782596,283050.2149930253,true,660101.4063852343
+neutral,0.5,471750.35832170886,283050.2149930253,true,188700.14332868357

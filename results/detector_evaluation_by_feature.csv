@@ -1,0 +1,169 @@
+rule,effect_size,is_false_alarm,n_scenarios,detection_rate,ci_lower,ci_upper,feature
+PSI > 0.25 (fija),0.0,true,100,0.0,0.0,0.0,loan_amnt
+PSI > 0.25 (fija),0.05,false,100,0.0,0.0,0.0,loan_amnt
+PSI > 0.25 (fija),0.1,false,100,0.0,0.0,0.0,loan_amnt
+PSI > 0.25 (fija),0.2,false,100,0.0,0.0,0.0,loan_amnt
+PSI > 0.25 (fija),0.5,false,100,1.0,1.0,1.0,loan_amnt
+PSI > 0.25 (fija),1.0,false,100,1.0,1.0,1.0,loan_amnt
+PSI > q95 nulo (empírica),0.0,true,100,0.02,0.0,0.05,loan_amnt
+PSI > q95 nulo (empírica),0.05,false,100,0.89,0.81,0.95,loan_amnt
+PSI > q95 nulo (empírica),0.1,false,100,1.0,1.0,1.0,loan_amnt
+PSI > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,loan_amnt
+PSI > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,loan_amnt
+PSI > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,loan_amnt
+KS p < 0.05 (fija),0.0,true,100,0.02,0.0,0.05,loan_amnt
+KS p < 0.05 (fija),0.05,false,100,1.0,1.0,1.0,loan_amnt
+KS p < 0.05 (fija),0.1,false,100,1.0,1.0,1.0,loan_amnt
+KS p < 0.05 (fija),0.2,false,100,1.0,1.0,1.0,loan_amnt
+KS p < 0.05 (fija),0.5,false,100,1.0,1.0,1.0,loan_amnt
+KS p < 0.05 (fija),1.0,false,100,1.0,1.0,1.0,loan_amnt
+KS > q95 nulo (empírica),0.0,true,100,0.02,0.0,0.05,loan_amnt
+KS > q95 nulo (empírica),0.05,false,100,1.0,1.0,1.0,loan_amnt
+KS > q95 nulo (empírica),0.1,false,100,1.0,1.0,1.0,loan_amnt
+KS > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,loan_amnt
+KS > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,loan_amnt
+KS > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,loan_amnt
+PSI > 0.25 (fija),0.0,true,100,0.0,0.0,0.0,int_rate
+PSI > 0.25 (fija),0.05,false,100,0.0,0.0,0.0,int_rate
+PSI > 0.25 (fija),0.1,false,100,0.0,0.0,0.0,int_rate
+PSI > 0.25 (fija),0.2,false,100,0.0,0.0,0.0,int_rate
+PSI > 0.25 (fija),0.5,false,100,1.0,1.0,1.0,int_rate
+PSI > 0.25 (fija),1.0,false,100,1.0,1.0,1.0,int_rate
+PSI > q95 nulo (empírica),0.0,true,100,0.02,0.0,0.05,int_rate
+PSI > q95 nulo (empírica),0.05,false,100,0.93,0.88,0.98,int_rate
+PSI > q95 nulo (empírica),0.1,false,100,1.0,1.0,1.0,int_rate
+PSI > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,int_rate
+PSI > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,int_rate
+PSI > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,int_rate
+KS p < 0.05 (fija),0.0,true,100,0.03,0.0,0.07,int_rate
+KS p < 0.05 (fija),0.05,false,100,1.0,1.0,1.0,int_rate
+KS p < 0.05 (fija),0.1,false,100,1.0,1.0,1.0,int_rate
+KS p < 0.05 (fija),0.2,false,100,1.0,1.0,1.0,int_rate
+KS p < 0.05 (fija),0.5,false,100,1.0,1.0,1.0,int_rate
+KS p < 0.05 (fija),1.0,false,100,1.0,1.0,1.0,int_rate
+KS > q95 nulo (empírica),0.0,true,100,0.03,0.0,0.06,int_rate
+KS > q95 nulo (empírica),0.05,false,100,1.0,1.0,1.0,int_rate
+KS > q95 nulo (empírica),0.1,false,100,1.0,1.0,1.0,int_rate
+KS > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,int_rate
+KS > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,int_rate
+KS > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,int_rate
+PSI > 0.25 (fija),0.0,true,100,0.0,0.0,0.0,dti
+PSI > 0.25 (fija),0.05,false,100,0.0,0.0,0.0,dti
+PSI > 0.25 (fija),0.1,false,100,0.0,0.0,0.0,dti
+PSI > 0.25 (fija),0.2,false,100,0.0,0.0,0.0,dti
+PSI > 0.25 (fija),0.5,false,100,0.75,0.66,0.84,dti
+PSI > 0.25 (fija),1.0,false,100,1.0,1.0,1.0,dti
+PSI > q95 nulo (empírica),0.0,true,100,0.07,0.03,0.12,dti
+PSI > q95 nulo (empírica),0.05,false,100,0.38,0.2847500000000001,0.49,dti
+PSI > q95 nulo (empírica),0.1,false,100,0.98,0.95,1.0,dti
+PSI > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,dti
+PSI > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,dti
+PSI > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,dti
+KS p < 0.05 (fija),0.0,true,100,0.05,0.01,0.1,dti
+KS p < 0.05 (fija),0.05,false,100,0.54,0.44,0.64,dti
+KS p < 0.05 (fija),0.1,false,100,0.98,0.95,1.0,dti
+KS p < 0.05 (fija),0.2,false,100,1.0,1.0,1.0,dti
+KS p < 0.05 (fija),0.5,false,100,1.0,1.0,1.0,dti
+KS p < 0.05 (fija),1.0,false,100,1.0,1.0,1.0,dti
+KS > q95 nulo (empírica),0.0,true,100,0.09,0.04,0.14,dti
+KS > q95 nulo (empírica),0.05,false,100,0.59,0.5,0.68,dti
+KS > q95 nulo (empírica),0.1,false,100,0.99,0.97,1.0,dti
+KS > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,dti
+KS > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,dti
+KS > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,dti
+PSI > 0.25 (fija),0.0,true,100,0.0,0.0,0.0,annual_inc
+PSI > 0.25 (fija),0.05,false,100,0.0,0.0,0.0,annual_inc
+PSI > 0.25 (fija),0.1,false,100,0.0,0.0,0.0,annual_inc
+PSI > 0.25 (fija),0.2,false,100,0.9,0.84,0.95,annual_inc
+PSI > 0.25 (fija),0.5,false,100,1.0,1.0,1.0,annual_inc
+PSI > 0.25 (fija),1.0,false,100,1.0,1.0,1.0,annual_inc
+PSI > q95 nulo (empírica),0.0,true,100,0.07,0.024750000000000102,0.12,annual_inc
+PSI > q95 nulo (empírica),0.05,false,100,1.0,1.0,1.0,annual_inc
+PSI > q95 nulo (empírica),0.1,false,100,1.0,1.0,1.0,annual_inc
+PSI > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,annual_inc
+PSI > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,annual_inc
+PSI > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,annual_inc
+KS p < 0.05 (fija),0.0,true,100,0.04,0.01,0.08,annual_inc
+KS p < 0.05 (fija),0.05,false,100,1.0,1.0,1.0,annual_inc
+KS p < 0.05 (fija),0.1,false,100,1.0,1.0,1.0,annual_inc
+KS p < 0.05 (fija),0.2,false,100,1.0,1.0,1.0,annual_inc
+KS p < 0.05 (fija),0.5,false,100,1.0,1.0,1.0,annual_inc
+KS p < 0.05 (fija),1.0,false,100,1.0,1.0,1.0,annual_inc
+KS > q95 nulo (empírica),0.0,true,100,0.04,0.01,0.08,annual_inc
+KS > q95 nulo (empírica),0.05,false,100,1.0,1.0,1.0,annual_inc
+KS > q95 nulo (empírica),0.1,false,100,1.0,1.0,1.0,annual_inc
+KS > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,annual_inc
+KS > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,annual_inc
+KS > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,annual_inc
+PSI > 0.25 (fija),0.0,true,100,0.0,0.0,0.0,delinq_2yrs
+PSI > 0.25 (fija),0.05,false,100,0.0,0.0,0.0,delinq_2yrs
+PSI > 0.25 (fija),0.1,false,100,0.0,0.0,0.0,delinq_2yrs
+PSI > 0.25 (fija),0.2,false,100,0.0,0.0,0.0,delinq_2yrs
+PSI > 0.25 (fija),0.5,false,100,0.0,0.0,0.0,delinq_2yrs
+PSI > 0.25 (fija),1.0,false,100,0.0,0.0,0.0,delinq_2yrs
+PSI > q95 nulo (empírica),0.0,true,100,0.12,0.06,0.19,delinq_2yrs
+PSI > q95 nulo (empírica),0.05,false,100,0.05,0.01,0.09,delinq_2yrs
+PSI > q95 nulo (empírica),0.1,false,100,0.06,0.02,0.11,delinq_2yrs
+PSI > q95 nulo (empírica),0.2,false,100,0.03,0.0,0.07,delinq_2yrs
+PSI > q95 nulo (empírica),0.5,false,100,0.08,0.03,0.13,delinq_2yrs
+PSI > q95 nulo (empírica),1.0,false,100,0.1,0.05,0.16,delinq_2yrs
+KS p < 0.05 (fija),0.0,true,100,0.0,0.0,0.0,delinq_2yrs
+KS p < 0.05 (fija),0.05,false,100,1.0,1.0,1.0,delinq_2yrs
+KS p < 0.05 (fija),0.1,false,100,1.0,1.0,1.0,delinq_2yrs
+KS p < 0.05 (fija),0.2,false,100,1.0,1.0,1.0,delinq_2yrs
+KS p < 0.05 (fija),0.5,false,100,1.0,1.0,1.0,delinq_2yrs
+KS p < 0.05 (fija),1.0,false,100,1.0,1.0,1.0,delinq_2yrs
+KS > q95 nulo (empírica),0.0,true,100,0.12,0.06,0.19,delinq_2yrs
+KS > q95 nulo (empírica),0.05,false,100,1.0,1.0,1.0,delinq_2yrs
+KS > q95 nulo (empírica),0.1,false,100,1.0,1.0,1.0,delinq_2yrs
+KS > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,delinq_2yrs
+KS > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,delinq_2yrs
+KS > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,delinq_2yrs
+PSI > 0.25 (fija),0.0,true,100,0.0,0.0,0.0,term
+PSI > 0.25 (fija),0.05,false,100,0.0,0.0,0.0,term
+PSI > 0.25 (fija),0.1,false,100,0.0,0.0,0.0,term
+PSI > 0.25 (fija),0.2,false,100,0.0,0.0,0.0,term
+PSI > 0.25 (fija),0.5,false,100,0.0,0.0,0.0,term
+PSI > 0.25 (fija),1.0,false,100,0.0,0.0,0.0,term
+PSI > q95 nulo (empírica),0.0,true,100,0.06,0.02,0.1,term
+PSI > q95 nulo (empírica),0.05,false,100,0.32,0.24,0.42,term
+PSI > q95 nulo (empírica),0.1,false,100,0.59,0.49,0.69,term
+PSI > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,term
+PSI > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,term
+PSI > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,term
+KS p < 0.05 (fija),0.0,true,100,0.01,0.0,0.04,term
+KS p < 0.05 (fija),0.05,false,100,0.02,0.0,0.05,term
+KS p < 0.05 (fija),0.1,false,100,0.15,0.08,0.22,term
+KS p < 0.05 (fija),0.2,false,100,0.94,0.89,0.98,term
+KS p < 0.05 (fija),0.5,false,100,1.0,1.0,1.0,term
+KS p < 0.05 (fija),1.0,false,100,1.0,1.0,1.0,term
+KS > q95 nulo (empírica),0.0,true,100,0.06,0.014750000000000103,0.1,term
+KS > q95 nulo (empírica),0.05,false,100,0.32,0.23,0.41,term
+KS > q95 nulo (empírica),0.1,false,100,0.6,0.4947500000000001,0.69,term
+KS > q95 nulo (empírica),0.2,false,100,1.0,1.0,1.0,term
+KS > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,term
+KS > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,term
+PSI > 0.25 (fija),0.0,true,100,0.0,0.0,0.0,emp_length
+PSI > 0.25 (fija),0.05,false,100,0.0,0.0,0.0,emp_length
+PSI > 0.25 (fija),0.1,false,100,0.0,0.0,0.0,emp_length
+PSI > 0.25 (fija),0.2,false,100,0.0,0.0,0.0,emp_length
+PSI > 0.25 (fija),0.5,false,100,0.0,0.0,0.0,emp_length
+PSI > 0.25 (fija),1.0,false,100,0.0,0.0,0.0,emp_length
+PSI > q95 nulo (empírica),0.0,true,100,0.07,0.02,0.12524999999999978,emp_length
+PSI > q95 nulo (empírica),0.05,false,100,0.07,0.02,0.12,emp_length
+PSI > q95 nulo (empírica),0.1,false,100,0.25,0.1747500000000001,0.33,emp_length
+PSI > q95 nulo (empírica),0.2,false,100,0.81,0.74,0.88,emp_length
+PSI > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,emp_length
+PSI > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,emp_length
+KS p < 0.05 (fija),0.0,true,100,0.02,0.0,0.05,emp_length
+KS p < 0.05 (fija),0.05,false,100,0.04,0.01,0.08,emp_length
+KS p < 0.05 (fija),0.1,false,100,0.29,0.21,0.38,emp_length
+KS p < 0.05 (fija),0.2,false,100,0.89,0.8347500000000001,0.95,emp_length
+KS p < 0.05 (fija),0.5,false,100,1.0,1.0,1.0,emp_length
+KS p < 0.05 (fija),1.0,false,100,1.0,1.0,1.0,emp_length
+KS > q95 nulo (empírica),0.0,true,100,0.05,0.01,0.09,emp_length
+KS > q95 nulo (empírica),0.05,false,100,0.08,0.03,0.14,emp_length
+KS > q95 nulo (empírica),0.1,false,100,0.41,0.32,0.51,emp_length
+KS > q95 nulo (empírica),0.2,false,100,0.94,0.89,0.99,emp_length
+KS > q95 nulo (empírica),0.5,false,100,1.0,1.0,1.0,emp_length
+KS > q95 nulo (empírica),1.0,false,100,1.0,1.0,1.0,emp_length

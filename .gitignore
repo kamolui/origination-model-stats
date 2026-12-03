@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local agent state
+.omc/
+
+# OS
+.DS_Store
+
+# Generated drift scenarios (regenerate with `uv run python -m drift.simulate`)
+src/data/scenarios/
